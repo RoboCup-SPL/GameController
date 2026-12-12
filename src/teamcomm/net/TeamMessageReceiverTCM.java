@@ -31,7 +31,7 @@ public class TeamMessageReceiverTCM extends TeamMessageReceiver {
     /**
      * Creates the only instance of the TeamMessageReceiver.
      * @param multicast Should it also listen to multicast packets? This also means
-     *                  that ip adresses are computed based on the player number.
+     *                  that ip addresses are computed based on the player number.
      *
      * @return instance
      */
